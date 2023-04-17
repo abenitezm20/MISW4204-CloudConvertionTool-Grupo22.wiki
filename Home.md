@@ -33,3 +33,8 @@ Welcome to the MISW4204-CloudConvertionTool-Grupo22 wiki!
   </tr>
 </table>
 
+### ENTREGA 1
+
+* Arquitectuca, Conclusiones y consideraciones
+* Analisís de Capacidad
+
