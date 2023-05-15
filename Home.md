@@ -82,12 +82,12 @@ Welcome to the MISW4204-CloudConvertionTool-Grupo22 wiki!
 
 *** Arquitectura, Conclusiones y consideraciones**
 
-[Grupo 22 - Arquitectura, conclusiones y consideraciones (Cuarta Entrega).pdf](https://github.com/abenitezm20/MISW4204-CloudConvertionTool-Grupo22/files/11474065/Grupo.22.-.Arquitectura.conclusiones.y.consideraciones.Cuarta.Entrega.pdf)
+[Proyecto 1 entrega 4 Grupo 22 - Arquitectura, conclusiones y consideraciones.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EZJr79dJY0lMpUz8VbQUDnkBKvbmUhszaCH625l_FDEwVg?e=KLLuam)
 
 
 *** Analisís de Capacidad**
 
-[Grupo 22 - Escenario y Pruebas de Estrés API REST y Batch (Cuarta Entrega).pdf](https://github.com/abenitezm20/MISW4204-CloudConvertionTool-Grupo22/files/11474066/Grupo.22.-.Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.Cuarta.Entrega.pdf)
+[Entrega 4 - Grupo 22 - Escenario y Pruebas de Estrés API REST y Batch.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EeJthImtfjtGrGiGiMMTX7QBZqhyunXvj4Zp3CZ5Gum9Nw?e=3EekhX)
 
 
 ### VIDEO Entrega 4
